@@ -30,6 +30,9 @@ const NavBar = () => {
                 <Link to="/StudentRegistration" className="nav-link">
                     Student Registration
                 </Link>
+                <Link to="/Category" className="nav-link">
+                    Category
+                </Link>
 
                 <Link to="/Layout" className="nav-link">
                     Layout
