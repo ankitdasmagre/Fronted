@@ -1,0 +1,177 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.page{
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.header{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 24px;
+    background-color: #2b3a67;
+    color: white;
+}
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+}
+.search{
+    flex: 1;
+    padding: 10px 14px;
+    border-radius: 4px;
+    border: none;
+    font-size: 16px;
+}
+.serch:focus{
+    outline: none;
+    border-color: white;
+}
+
+.cart-btn {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 4px;
+    background-color: #ffb400;
+    font-weight: bold;
+    cursor: pointer;
+
+}
+.banner{
+    margin:20px 24px;
+    padding: 40px 24px;
+    border-radius: 12px;
+    background: linear-gradient(90deg, #ff7e5f, #feb47b);
+    color: white;
+    text-align: center;
+}
+.banner h2{
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.section{
+    margin:24px;
+}
+
+.section-title{
+    font-size: 24px;
+    margin-bottom: 16px;
+}
+
+  
+
+.category-list{
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+.category-btn {
+    min-width: 130px;
+    padding: 14px 24px;
+    border: 1px solid #dde1ea;
+    border-radius: 10px;
+    background-color: white;
+    color: #2b3a67;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    transition: all 0.2s;
+}
+
+.category-btn:hover {
+    background-color: #2b3a67;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.category-btn.active {
+    background-color: #2b3a67;
+    color: white;
+}
+
+.brand-list{
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+.brand-btn {
+    padding: 8px 22px;
+    border: 1px solid #dde1ea;
+    border-radius: 20px;
+    background-color: white;
+    color: #444;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.brand-btn:hover {
+    background-color: #ffb400;
+    color: #222;
+}
+
+.brand-btn.active {
+    background-color: #ffb400;
+    color: #222;
+    font-weight: bold;
+}
+
+
+.item-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.item-card{
+    padding: 16px;
+    background-color: white;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.item-image{
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    background-color: #f0f2f8;
+    border-radius: 8px;
+}
+
+.item-name{
+    margin-top: 12px;
+    font-size: 16px;
+}
+
+.item-meta{
+    margin-top: 4px;
+    font-size: 14px;
+    color: #777;
+}
+
+.item-price{
+    margin-top: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #2b3a67;
+}
+
+.add-btn{
+    margin-top: 12px;
+    padding: 10px;
+    width: 100%;
+    border: none;
+    border-radius: 6px;
+    background-color: #2b3a67;
+    color: white;
+    cursor: pointer;
+}
